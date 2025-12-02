@@ -1,0 +1,66 @@
+{% extends "base.html" %}
+{% block title%}
+Contact
+
+{%endblock%}
+
+{%block content%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        input[type="submit"]{
+            background-color: #004080;
+            color:white;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body><center>
+    <header>
+        <div>
+        <h1> Contact us - City Hospital</h1>
+        </div>
+    </header>
+    <h2>GET IN TOUCH</h2>
+    <p>Need assistance? please fill out the form below we will get back to you as soon as possible</p>
+    <table cellpadding=20 cellspacing=20 border=.5 align=center>
+     <tr>
+    <form action="#" method="POST">
+        {% csrf_token %}
+     <th>
+    <label for="name">Your Name</label>
+     </th><td>
+    <input type="text" name="name" required>
+     </td></tr>
+     <tr>
+        <th>
+    <label for="email">Email ID</label></th>
+    <td>
+    <input type="email" name="email" required>
+    </td> </tr>
+    <tr>
+        <th>
+
+    <label for="feedback"> Feedback</label></th>
+    <td>
+    <textarea id="feedback" name="feedback" rows="4" required></textarea>
+    </td><tr>
+        <td>
+    <input type="submit" value="Submit">
+        </td>
+    </tr>
+    </form>
+</table>
+</center>
+<footer>
+    <p>&copy; 2024 City Hospital. All rigths reserved.</p>
+</footer>
+</body>
+</html>
+{%endblock%}
